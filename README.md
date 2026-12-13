@@ -1,2 +1,1 @@
-# sushilike-beta
-Sushi Like Beta v2.4
+Sushi Like Web v2.4 beta. Sube el contenido de esta carpeta al repositorio GitHub. Cloudflare Pages: rama main, framework None, build command exit 0, output public, variable SHEETS_API_URL (URL /exec de Apps Script). No activar GitHub Pages para producción: la API necesita Pages Functions.
